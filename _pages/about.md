@@ -69,7 +69,7 @@ Awards
 ======
 - *2023* UAI Best Student Paper Award  
 - *2024* Google Travel Grant, ICLR 2024  
-- *2025* 国家级高层次青年人才计划 2025
+- *2025* 国家级高层次青年人才计划
 
 Academic Service
 ======
