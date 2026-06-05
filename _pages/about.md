@@ -14,13 +14,14 @@ I'm Assistant Professor at the [School of Artificial Intelligence](https://soai.
 
 I am currently striving to push the boundary of Deep Learning models on exploring the World, such as:
 - [Formulation] Theory of foundational World Models;
-- [Exploration] Self-evolving Agent for AI Creativity;
+- [Exploration] Self-improving System;
 - [Generation] Consistency, Interactions and Efficiency of Generative Wolrd Models;
 
 Any practical ideas aiming to advance AGI from similar aspects are also welcomed.  <font color=red>We have plenty of opennings for researchers, potential PhD students and interns. Feel free to reach out and have a chat!</font>
 
 News
 ======
+- [Jun 2026] Multi-World awarded as Best Paper of CVPR 2026 Multi-Agent Robotic System workshop;
 - [Apr 2026] Our Multi Agent World Model released. 
 - [Aug 2025] One paper got accepted to EMNLP 2025 main.
 
