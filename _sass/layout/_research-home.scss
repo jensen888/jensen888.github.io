@@ -1,0 +1,68 @@
+/* Homepage research section. Text lives in _pages/about.md. */
+.research-announcement {
+  margin: 2rem 0;
+  padding: 1.3rem 1.5rem;
+  border-left: 5px solid #ffb547;
+  border-radius: 6px;
+  background: #fff7eb;
+  color: #4c6073;
+
+  p { margin: 0; line-height: 1.7; }
+
+  .research-announcement__lead {
+    margin-bottom: 1.2rem;
+    color: #d92d32;
+    font-weight: 600;
+    font-style: italic;
+  }
+}
+
+.page__content .research-overview {
+  margin-bottom: 2rem;
+
+  h2 {
+    margin: 1.8rem 0 1.1rem;
+    padding: 0;
+    border: 0;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 400;
+    line-height: 1.3;
+  }
+
+  .research-mission { margin-bottom: 1.8rem; line-height: 1.8; }
+  .research-mission strong { color: #9c3c87; }
+
+  .research-card {
+    margin: 0 0 1.3rem;
+    padding: 1.3rem 1.4rem;
+    border-left: 5px solid #4b545c;
+    border-radius: 11px;
+    background: #f6f7f8;
+    color: #405469;
+
+    h3 { margin: 0 0 0.8rem; font-size: 1rem; line-height: 1.7; }
+    h3 em { font-weight: 400; }
+    p { margin: 0; line-height: 1.7; }
+  }
+
+  .research-card--theory h3 em { color: #d92b67; }
+  .research-card--exploration h3 em { color: #008776; }
+  .research-card--generation h3 em { color: #5356d9; }
+}
+
+html[data-theme="dark"] {
+  .research-announcement { background: #392f24; color: #e0d9cf; }
+  .research-announcement .research-announcement__lead { color: #ff9292; }
+  .page__content .research-overview {
+    .research-mission strong { color: #e5a3d6; }
+    .research-card { background: #34383c; color: #e0e5eb; border-color: #a4aeb8; }
+    .research-card--theory h3 em { color: #ff8eb4; }
+    .research-card--exploration h3 em { color: #61dfc9; }
+    .research-card--generation h3 em { color: #b1b2ff; }
+  }
+}
+
+@media (max-width: 600px) {
+  .research-announcement { padding: 1rem; }
+  .page__content .research-overview .research-card { padding: 1rem; }
+}

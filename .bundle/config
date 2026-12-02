@@ -1,0 +1,5 @@
+---
+BUNDLE_MIRROR__HTTPS://RUBYGEMS__ORG/: "https://rubygems.org"
+BUNDLE_MIRROR__HTTPS://INDEX__RUBYGEMS__ORG/: "https://rubygems.org"
+BUNDLE_RETRY: "5"
+BUNDLE_TIMEOUT: "120"
